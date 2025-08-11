@@ -1,0 +1,10 @@
+# JS/TS
+node_modules/
+
+# Claude
+.mcp.json
+.serena/
+.claude/
+
+# PostgreSQL
+data/
